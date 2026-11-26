@@ -1,0 +1,3 @@
+public enum PowerUpType {
+    EXTRA_LIFE,STAR,BOMB,CLOCK,SHOVEL,SHIELD
+}
